@@ -6,6 +6,7 @@ import org.springframework.http.MediaType
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.*
 import org.springframework.web.multipart.MultipartFile
+import java.nio.file.Files
 
 @RestController
 @RequestMapping("/api/images")
@@ -17,9 +18,11 @@ class ImageController(private val imageService: ImageService) {
 
     @GetMapping("/{filename}")
     fun get(@PathVariable filename: String): ResponseEntity<UrlResource> {
-        val resource = UrlResource(imageService.getImagePath(filename).toUri())
+        val path = imageService.getImagePath(filename)
+        val resource = UrlResource(path.toUri())
+        val contentType = Files.probeContentType(path) ?: "application/octet-stream"
         return ResponseEntity.ok()
-            .contentType(MediaType.IMAGE_PNG)
+            .contentType(MediaType.parseMediaType(contentType))
             .body(resource)
     }
 }

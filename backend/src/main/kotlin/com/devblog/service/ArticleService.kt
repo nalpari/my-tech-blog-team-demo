@@ -59,12 +59,10 @@ class ArticleService(
         return articleRepository.save(article).toResponse()
     }
 
-    @Transactional(readOnly = true)
     fun getBySlug(slug: String): ArticleResponse {
         val article = articleRepository.findBySlug(slug)
             ?: throw IllegalArgumentException("Article not found")
-        article.viewCount++
-        articleRepository.save(article)
+        articleRepository.incrementViewCount(slug)
         return article.toResponse()
     }
 
@@ -93,6 +91,13 @@ class ArticleService(
             articleRepository.findByAuthorId(authorId, pageable)
         }
         return articles.toListResponse()
+    }
+
+    @Transactional(readOnly = true)
+    fun getMyArticles(email: String, status: ArticleStatus?, page: Int, size: Int): ArticleListResponse {
+        val author = userRepository.findByEmail(email)
+            ?: throw IllegalArgumentException("Author not found")
+        return getByAuthor(author.id, status, page, size)
     }
 
     @Transactional(readOnly = true)

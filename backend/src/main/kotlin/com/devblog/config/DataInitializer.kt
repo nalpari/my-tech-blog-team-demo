@@ -9,9 +9,11 @@ import com.devblog.repository.TagRepository
 import com.devblog.repository.UserRepository
 import org.springframework.boot.CommandLineRunner
 import org.springframework.security.crypto.password.PasswordEncoder
+import org.springframework.context.annotation.Profile
 import org.springframework.stereotype.Component
 
 @Component
+@Profile("dev", "default")
 class DataInitializer(
     private val categoryRepository: CategoryRepository,
     private val tagRepository: TagRepository,

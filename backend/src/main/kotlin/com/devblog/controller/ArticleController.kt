@@ -43,10 +43,17 @@ class ArticleController(private val articleService: ArticleService) {
     @GetMapping("/author/{authorId}")
     fun getByAuthor(
         @PathVariable authorId: Long,
+        @RequestParam(defaultValue = "0") page: Int,
+        @RequestParam(defaultValue = "10") size: Int
+    ): ArticleListResponse = articleService.getByAuthor(authorId, ArticleStatus.PUBLISHED, page, size)
+
+    @GetMapping("/my")
+    fun getMyArticles(
+        @AuthenticationPrincipal user: UserDetails,
         @RequestParam(required = false) status: ArticleStatus?,
         @RequestParam(defaultValue = "0") page: Int,
         @RequestParam(defaultValue = "10") size: Int
-    ): ArticleListResponse = articleService.getByAuthor(authorId, status, page, size)
+    ): ArticleListResponse = articleService.getMyArticles(user.username, status, page, size)
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
