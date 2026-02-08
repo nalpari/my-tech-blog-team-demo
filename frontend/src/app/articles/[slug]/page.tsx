@@ -24,12 +24,31 @@ export async function generateMetadata({ params }: ArticlePageProps) {
   const { slug } = await params;
   try {
     const article = await getArticle(slug);
+    const title = article.title;
+    const description = article.summary || article.title;
     return {
-      title: `${article.title} - DevBlog`,
-      description: article.summary || article.title,
+      title,
+      description,
+      openGraph: {
+        title,
+        description,
+        type: "article",
+        publishedTime: article.publishedAt || undefined,
+        authors: [article.author.name],
+        tags: article.tags.map((t) => t.name),
+        ...(article.coverImageUrl && {
+          images: [{ url: article.coverImageUrl, width: 1200, height: 630 }],
+        }),
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        ...(article.coverImageUrl && { images: [article.coverImageUrl] }),
+      },
     };
   } catch {
-    return { title: "Article not found - DevBlog" };
+    return { title: "Article not found" };
   }
 }
 

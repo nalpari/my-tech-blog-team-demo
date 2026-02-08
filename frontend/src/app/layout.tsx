@@ -6,9 +6,30 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "DevBlog - Developer Blog Platform",
+  title: {
+    default: "DevBlog - Developer Blog Platform",
+    template: "%s | DevBlog",
+  },
   description:
     "A modern developer blog platform built with Next.js and Spring Boot",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "DevBlog",
+    title: "DevBlog - Developer Blog Platform",
+    description:
+      "A modern developer blog platform built with Next.js and Spring Boot",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "DevBlog - Developer Blog Platform",
+    description:
+      "A modern developer blog platform built with Next.js and Spring Boot",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
