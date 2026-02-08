@@ -1,0 +1,991 @@
+{
+  "timestamp": "2026-02-08T08:26:04.272Z",
+  "reason": "compaction",
+  "status": {
+    "version": "2.0",
+    "lastUpdated": "2026-02-08T07:50:44.873Z",
+    "activeFeatures": [
+      "devblog",
+      "backend",
+      "enums",
+      "entity",
+      "repository",
+      "security",
+      "config",
+      "request",
+      "frontend",
+      "response",
+      "service",
+      "providers",
+      "stores",
+      "layout",
+      "exception",
+      "controller",
+      "article",
+      "_components",
+      "[slug]",
+      "(auth)",
+      "login",
+      "signup",
+      "write",
+      "[id]",
+      "editor",
+      "dashboard",
+      "search"
+    ],
+    "primaryFeature": "devblog",
+    "features": {
+      "devblog": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:32:24.210Z",
+          "lastUpdated": "2026-02-08T07:32:24.210Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/DevBlogApplication.kt"
+      },
+      "backend": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:33:17.725Z",
+          "lastUpdated": "2026-02-08T07:33:17.725Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/gradlew.bat"
+      },
+      "enums": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:33:50.193Z",
+          "lastUpdated": "2026-02-08T07:33:51.093Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/entity/enums/ArticleStatus.kt"
+      },
+      "entity": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:33:54.724Z",
+          "lastUpdated": "2026-02-08T07:34:04.009Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/entity/Subscriber.kt"
+      },
+      "repository": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:34:22.374Z",
+          "lastUpdated": "2026-02-08T07:49:56.183Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/repository/ArticleRepository.kt"
+      },
+      "security": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:34:51.051Z",
+          "lastUpdated": "2026-02-08T07:35:00.601Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/security/JwtAuthenticationFilter.kt"
+      },
+      "config": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:35:07.003Z",
+          "lastUpdated": "2026-02-08T07:50:24.801Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/config/DataInitializer.kt"
+      },
+      "request": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:35:26.730Z",
+          "lastUpdated": "2026-02-08T07:35:34.092Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/dto/request/SubscribeRequest.kt"
+      },
+      "frontend": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:35:27.714Z",
+          "lastUpdated": "2026-02-08T07:44:25.097Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/layout.tsx"
+      },
+      "response": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:35:37.568Z",
+          "lastUpdated": "2026-02-08T07:35:44.283Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/dto/response/ErrorResponse.kt"
+      },
+      "service": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:35:53.259Z",
+          "lastUpdated": "2026-02-08T07:50:44.873Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/service/ArticleService.kt"
+      },
+      "providers": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:03.497Z",
+          "lastUpdated": "2026-02-08T07:36:03.497Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/providers/query-provider.tsx"
+      },
+      "stores": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:09.226Z",
+          "lastUpdated": "2026-02-08T07:36:09.226Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/stores/auth-store.ts"
+      },
+      "layout": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:22.123Z",
+          "lastUpdated": "2026-02-08T07:36:29.976Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/components/layout/sidebar.tsx"
+      },
+      "exception": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:25.811Z",
+          "lastUpdated": "2026-02-08T07:36:30.359Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/exception/GlobalExceptionHandler.kt"
+      },
+      "controller": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:33.192Z",
+          "lastUpdated": "2026-02-08T07:50:34.871Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/backend/src/main/kotlin/com/devblog/controller/ArticleController.kt"
+      },
+      "article": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:36:36.755Z",
+          "lastUpdated": "2026-02-08T07:40:10.155Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/components/article/share-buttons.tsx"
+      },
+      "_components": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:38:55.250Z",
+          "lastUpdated": "2026-02-08T07:38:55.250Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/_components/article-list.tsx"
+      },
+      "[slug]": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:39:10.227Z",
+          "lastUpdated": "2026-02-08T07:44:35.469Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/articles/[slug]/page.tsx"
+      },
+      "(auth)": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:14.389Z",
+          "lastUpdated": "2026-02-08T07:40:14.389Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(auth)/layout.tsx"
+      },
+      "login": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:25.694Z",
+          "lastUpdated": "2026-02-08T07:40:25.694Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(auth)/login/page.tsx"
+      },
+      "signup": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:32.320Z",
+          "lastUpdated": "2026-02-08T07:40:32.320Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(auth)/signup/page.tsx"
+      },
+      "write": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:36.845Z",
+          "lastUpdated": "2026-02-08T07:40:36.845Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(authenticated)/write/page.tsx"
+      },
+      "[id]": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:39.062Z",
+          "lastUpdated": "2026-02-08T07:40:39.062Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(authenticated)/write/[id]/page.tsx"
+      },
+      "editor": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:40:56.108Z",
+          "lastUpdated": "2026-02-08T07:41:19.106Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/components/editor/article-sidebar.tsx"
+      },
+      "dashboard": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:41:41.411Z",
+          "lastUpdated": "2026-02-08T07:41:41.411Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/(authenticated)/dashboard/page.tsx"
+      },
+      "search": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-08T07:41:48.903Z",
+          "lastUpdated": "2026-02-08T07:41:48.903Z"
+        },
+        "lastFile": "/mnt/d/dev/my-tech-blog-team-demo/frontend/src/app/search/page.tsx"
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-02-08T06:31:11.038Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-02-08T07:50:44.873Z"
+    },
+    "history": [
+      {
+        "timestamp": "2026-02-08T07:32:24.210Z",
+        "feature": "devblog",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:33:17.725Z",
+        "feature": "backend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:33:50.193Z",
+        "feature": "enums",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:33:51.093Z",
+        "feature": "enums",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:33:54.724Z",
+        "feature": "entity",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:33:59.665Z",
+        "feature": "entity",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:00.984Z",
+        "feature": "entity",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:02.295Z",
+        "feature": "entity",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:04.009Z",
+        "feature": "entity",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:22.374Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:25.808Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:26.753Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:28.970Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:30.042Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:51.051Z",
+        "feature": "security",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:34:56.685Z",
+        "feature": "security",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:00.601Z",
+        "feature": "security",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:07.003Z",
+        "feature": "config",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:26.730Z",
+        "feature": "request",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:27.714Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:28.139Z",
+        "feature": "request",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:33.012Z",
+        "feature": "request",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:34.092Z",
+        "feature": "request",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:37.568Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:38.520Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:39.520Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:40.379Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:42.230Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:43.487Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:44.283Z",
+        "feature": "response",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:53.259Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:35:56.856Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:00.823Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:02.021Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:03.497Z",
+        "feature": "providers",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:09.226Z",
+        "feature": "stores",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:14.155Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:14.596Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:15.415Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:17.173Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:18.930Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:22.123Z",
+        "feature": "layout",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:22.328Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:25.811Z",
+        "feature": "exception",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:26.597Z",
+        "feature": "exception",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:28.417Z",
+        "feature": "layout",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:29.976Z",
+        "feature": "layout",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:30.359Z",
+        "feature": "exception",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:33.192Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:36.755Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:39.795Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:43.834Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:45.233Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:45.800Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:46.614Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:48.011Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:50.452Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:50.622Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:55.953Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:56.604Z",
+        "feature": "config",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:36:58.598Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:37:41.607Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:37:45.833Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:37:48.654Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:38:48.526Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:38:55.250Z",
+        "feature": "_components",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:39:10.227Z",
+        "feature": "[slug]",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:39:13.754Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:39:32.662Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:39:43.511Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:39:58.299Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:04.091Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:10.155Z",
+        "feature": "article",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:14.389Z",
+        "feature": "(auth)",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:25.694Z",
+        "feature": "login",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:32.320Z",
+        "feature": "signup",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:36.845Z",
+        "feature": "write",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:39.062Z",
+        "feature": "[id]",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:40:56.108Z",
+        "feature": "editor",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:00.691Z",
+        "feature": "editor",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:07.960Z",
+        "feature": "editor",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:19.106Z",
+        "feature": "editor",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:41.411Z",
+        "feature": "dashboard",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:48.903Z",
+        "feature": "search",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:56.197Z",
+        "feature": "[slug]",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:41:59.508Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:44:18.033Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:44:19.089Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:44:25.097Z",
+        "feature": "frontend",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:44:35.469Z",
+        "feature": "[slug]",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:49:44.053Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:49:51.787Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:49:56.183Z",
+        "feature": "repository",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:50:09.051Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:50:15.307Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:50:24.801Z",
+        "feature": "config",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:50:34.871Z",
+        "feature": "controller",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-08T07:50:44.873Z",
+        "feature": "service",
+        "phase": "do",
+        "action": "updated"
+      }
+    ]
+  }
+}
