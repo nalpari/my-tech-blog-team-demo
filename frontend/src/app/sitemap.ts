@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getServerApiUrl } from "@/lib/server-api";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
@@ -26,7 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   try {
     const articlesRes = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/articles?size=100`,
+      `${getServerApiUrl()}/articles?size=100`,
       { next: { revalidate: 3600 } }
     );
 

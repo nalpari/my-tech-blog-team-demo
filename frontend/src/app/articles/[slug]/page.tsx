@@ -6,6 +6,7 @@ import { ShareButtons } from "@/components/article/share-buttons";
 import { CategoryBadge } from "@/components/common/category-badge";
 import { Clock, Eye } from "lucide-react";
 import type { ArticleResponse } from "@/types";
+import { getServerApiUrl } from "@/lib/server-api";
 
 interface ArticlePageProps {
   params: Promise<{ slug: string }>;
@@ -13,7 +14,7 @@ interface ArticlePageProps {
 
 async function getArticle(slug: string): Promise<ArticleResponse> {
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/articles/${slug}`,
+    `${getServerApiUrl()}/articles/${slug}`,
     { next: { revalidate: 60 } }
   );
   if (!res.ok) throw new Error("Article not found");
